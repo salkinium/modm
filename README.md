@@ -81,6 +81,7 @@ git clone --recurse-submodules --jobs 8 https://github.com/modm-io/modm.git
 	- [lwIP][]: Lightweight TCP/IP stack.
 	- [Nanopb][]: Embedded Protocol Buffers.
 	- [nlohmann JSON][]: Header-only JSON library.
+	- [Nunavut][]: Cyphal DSDL code generator for the [Cyphal public regulated data types][].
 	- [o1heap][]: Constant-time memory allocator.
 	- [printf][]: Small printf implementation.
 	- [ROSserial][]: Embedded ROS client.
@@ -1294,6 +1295,8 @@ and [many more contributors][contributors].
 [DroneCAN]:        https://dronecan.github.io
 [printf]:          https://github.com/eyalroz/printf
 [Nanopb]:          https://github.com/nanopb/nanopb
+[Nunavut]:         https://github.com/OpenCyphal/nunavut
+[Cyphal public regulated data types]: https://github.com/OpenCyphal/public_regulated_data_types
 [libcanard]:       https://github.com/OpenCyphal/libcanard
 [LVGL]:            https://lvgl.io
 [lwIP]:            https://savannah.nongnu.org/projects/lwip/
