@@ -2,3 +2,5 @@ Validation:
 - [driver] Fix HMC5883L Ga2_5 gain encoding: datasheet:HMC5883L PDF (Ga2_5 = 011), compile:g474re harness static_assert Ga2_5
 - [driver] Fix HMC5883L Y and Z axes swapped: datasheet:HMC5883L PDF (X Z Y register order), compile:g474re harness
 - [driver] Fix HMC58x3 magnetic field scale: datasheet:HMC5883L + HMC5843 PDF gain tables, compile:g474re harness
+
+- no hardware: sensor not on any board here
