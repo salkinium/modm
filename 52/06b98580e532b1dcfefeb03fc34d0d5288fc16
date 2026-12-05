@@ -1,1 +1,3 @@
 Validation: compile:examples/core/itm
+
+- [itm] recheck 2026-12-06: hw:nucleo-g474re: SWO at 2 MHz captured with OpenOCD, raw marker written to port 0 after each flushWriteBuffer(): 5 of 200 flushes returned with 'vw\\n' still staged before, 0 of 200 after
