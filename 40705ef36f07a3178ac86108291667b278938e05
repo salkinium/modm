@@ -1,0 +1,5 @@
+Validation:
+- [fiber] Return from poll_until() if the time has already passed: unittest: new fiber_test cases (sleep_until past unsigned time point, sleep_for negative), hosted all tests pass; compile: examples/core/fiber
+- [test] Check sleep_until() with an unsigned time point in the past: unittest: new fiber_test cases (sleep_until past unsigned time point, sleep_for negative), hosted all tests pass; compile: examples/core/fiber
+- [fiber] Return from poll_for() for non-positive durations: unittest: new fiber_test cases (sleep_until past unsigned time point, sleep_for negative), hosted all tests pass; compile: examples/core/fiber
+- [test] Check sleep_for() with a negative duration: unittest: new fiber_test cases (sleep_until past unsigned time point, sleep_for negative), hosted all tests pass; compile: examples/core/fiber
