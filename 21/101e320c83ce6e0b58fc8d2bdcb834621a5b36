@@ -1,0 +1,1 @@
+Validation: unittest:bcd_test.cpp testFromBcd invalid digits (rtc_impl change: no compile evidence); compile: examples/core/rtc for nucleo-g474re and nucleo-f429zi (review session)
