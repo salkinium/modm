@@ -1,0 +1,5 @@
+Validation:
+- [timer] Fix Timeout::remaining() across the clock wrap: unittest: timeout_test (clock wrap, max interval), periodic_timer_test (exact multiples); hosted all tests pass
+- [test] Check Timeout::remaining() across the clock wrap: unittest: timeout_test (clock wrap, max interval), periodic_timer_test (exact multiples); hosted all tests pass
+- [timer] Compare the maximum Timeout interval in common units: unittest: timeout_test (clock wrap, max interval), periodic_timer_test (exact multiples); hosted all tests pass
+- [timer] Count the last period of PeriodicTimer at exact multiples: unittest: timeout_test (clock wrap, max interval), periodic_timer_test (exact multiples); hosted all tests pass
