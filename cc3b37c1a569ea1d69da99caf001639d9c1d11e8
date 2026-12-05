@@ -1,0 +1,1 @@
+Validation: unittest:prescaler_counter_test.cpp overflow case (old code crashes), hosttest:pc.cpp (f=0 before psc 1000/cnt 64000/f=1 after)
