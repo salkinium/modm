@@ -1,3 +1,5 @@
 Validation:
 - [scheduler] Run tasks with interrupts enabled: hw:nucleo-g474re: task PRIMASK check 0/10 enabled before 10/10 after, hw:mega-2560-pro: SREG I-bit set in task (fixed code only), unittest:scheduler_test.cpp testNestedPriority, hosttest:sched.cpp stub lock (nested order + interrupts enabled)
 - [scheduler] Do not insert a ready task into the ready list again: unittest:scheduler_test.cpp testReadyTaskNotInsertedTwice, hosttest:sched.cpp (priority-0 task hung before, not after)
+
+- [scheduler] recheck 2026-12-06: hw:nucleo-g474re: processing unit tests incl. testReadyTaskNotInsertedTwice pass (11499 tests, OK)
