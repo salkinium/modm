@@ -1,1 +1,3 @@
 Validation: compile: tools/scripts/drivers_compile.py (feature/driver-compile-ci) on nucleo-g474re instantiates Nrf24Config and Nrf24Phy; both compile. No hardware (no nRF24 here)
+
+- hw:nucleo-f429zi 2026-12-06: SPI4 logic analyzer capture: getAddressWidth() sends 03 00, returns 3 (Byte5) with MISO pulled up and 0 with pull-down; dumpRegisters() prints all registers
