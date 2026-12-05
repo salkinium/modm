@@ -1,0 +1,5 @@
+Validation:
+- [driver] Fix MCP2515 extended ID decoding: hosttest:t.cpp MCP2515 0x1ABCDEF5 decoded 0x1AA1DEF5 before round-trips 6 IDs after, compile:examples/driver/can/mcp2515 + mcp2515_f4 + mcp2515_uart
+- [driver] Fix MCP2515 setFilter sending two bytes too few: compile:examples/driver/can/mcp2515 + mcp2515_f4 + mcp2515_uart + g474re harness
+- [driver] Fix MCP2515 dropping frames when all TX buffers are busy: compile:examples/driver/can/mcp2515 + mcp2515_f4 + mcp2515_uart + g474re harness
+- [driver] Clamp MCP2515 received DLC to 8 bytes: compile:examples/driver/can/mcp2515 + mcp2515_f4 + mcp2515_uart + g474re harness
