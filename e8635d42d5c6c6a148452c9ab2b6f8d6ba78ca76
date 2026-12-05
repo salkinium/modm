@@ -1,0 +1,3 @@
+Validation:
+- [driver] Mask AS5047 parity and error flag from the angle: compile:examples/driver/encoder/as5047 + g474re harness
+- [math] Fix IntegerAngle::getDelta wrap and per-instance state: unittest:angle_test.cpp testIntegerAngleDelta, hosttest:angle.cpp (4095->0 gives 0 before 1 after)
