@@ -1,3 +1,5 @@
 Validation:
 - [driver] Mask AS5047 parity and error flag from the angle: compile:examples/driver/encoder/as5047 + g474re harness
 - [math] Fix IntegerAngle::getDelta wrap and per-instance state: unittest:angle_test.cpp testIntegerAngleDelta, hosttest:angle.cpp (4095->0 gives 0 before 1 after)
+
+- hw:nucleo-f429zi 2026-12-06: As5047 on bit-bang SPI, MISO pulled high: angle 65535 and toDegree 1440 deg before, 16383 and 359.98 deg after. math unit tests incl. angle pass on the board (170478 tests) after adding <cstdint> to integer_traits.hpp (folded into this commit, the ARM unit test build failed without it)
