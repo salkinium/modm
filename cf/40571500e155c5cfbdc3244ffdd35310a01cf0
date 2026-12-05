@@ -2,3 +2,5 @@ Validation:
 - [driver] Fix ICM-42xxx readTemp/Accel/GyroData compile error: compile:examples/driver/inertial/ixm42xxx + g474re harness (I2C and SPI)
 - [driver] Sign-extend the ICM-42xxx 8-bit FIFO temperature: hosttest:ICM FIFO temperature (0xF6 -> 20.2 C after), compile:examples/driver/inertial/ixm42xxx_fifo + g474re harness
 - [driver] Fix ICM-42xxx 20-bit FIFO gyro extension bits: hosttest:ICM gyro nibble (14 before 15 after), compile:examples/driver/inertial/ixm42xxx_fifo + g474re harness
+
+- no hardware: sensor not on any board here
