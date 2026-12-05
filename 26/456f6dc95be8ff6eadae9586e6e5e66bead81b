@@ -1,0 +1,3 @@
+Validation:
+- [uart] Fix SAM U(S)ART ISR dropping received bytes: compile:examples/gpio/blinky SAM G55/E70/V71, read
+- [uart] Fix SAM U(S)ART baudrate divider off by one: hosttest:sambrgr.cpp with real Prescaler (921600 baud CD 19 before CD 20 after), compile:examples/gpio/blinky SAM G55/E70/V71

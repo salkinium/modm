@@ -1,0 +1,4 @@
+Validation:
+- [driver] Fix Sx128x::getStatus not compiling: compile:examples/driver/radio/sx128x_lora + g474re harness
+- [driver] Fix Sx128x UART transport single-byte read: compile:examples/driver/radio/sx128x_lora + g474re harness
+- [driver] Fix Sx128x::getPacketType returning a stale byte: compile:examples/driver/radio/sx128x_lora + g474re harness

@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix St7036 setCursor swapping column and line: compile:examples/driver/display/dogm163 + g474re harness
+- [driver] Fix HD44780 off-by-one bounds checks: compile:examples/driver/display/hd44780_avr + hd44780_f4 + g474re harness
