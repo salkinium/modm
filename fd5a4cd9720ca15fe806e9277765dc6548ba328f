@@ -1,0 +1,1 @@
+Validation: hw:nucleo-f207zg: BCR2.MBKEN 0->1 and BCR1 after enableAsynchronousWait 0x8200->0xb2db, datasheet:RM0090 37.5.6, compile:examples/ui/gui_f4_stm32_f4ve
