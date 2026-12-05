@@ -2,3 +2,5 @@ Validation:
 - [driver] Fix L3GD20 configure ignoring the measurement rate: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
 - [driver] Fix L3GD20 2000 dps scale: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
 - [driver] Fix L3GD20 updateControl register mapping: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
+
+- hw:disco-f303vc 2026-12-06 (L3GD20 on SPI1): configure(Dps2000, Hz760) CTRL1 0x0f before 0xff after; 2000 dps scale 35 before 70 mdps/LSB after; updateControl(Control4 FS=500dps) wrote CTRL1 (0x1f) before, CTRL4 0x10 + CTRL1 kept after, scale 17.5 mdps/LSB after
