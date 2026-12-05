@@ -1,0 +1,4 @@
+Validation:
+- [driver] Fix L3GD20 configure ignoring the measurement rate: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
+- [driver] Fix L3GD20 2000 dps scale: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
+- [driver] Fix L3GD20 updateControl register mapping: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness

@@ -1,0 +1,1 @@
+Validation: hosttest:encoder (8 decrements +5 before -8 after), compile:examples/driver/encoder/encoder_output + g474re harness

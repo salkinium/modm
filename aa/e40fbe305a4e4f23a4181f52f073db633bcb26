@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix ITG3200 setLowPassFilter compile error: compile:g474re harness (Itg3200 instantiated)
+- [driver] Fix ITG3200 updateRegister writing to the shadow index: compile:g474re harness (Itg3200 instantiated)
