@@ -1,0 +1,4 @@
+Validation:
+- [pio] Disable side-set for programs without side-set: hosttest:pio.cpp no-side-set static_assert (fails old passes new), unittest:platform:pio on rp-pico (build-only static_asserts), compile:examples/driver/pwm/ws2812_pio
+- [pio] Allow absolute jump addresses 15..31: unittest:platform:pio on rp-pico (build-only static_asserts), compile:examples/driver/pwm/ws2812_pio
+- [pio] Check the state machine frequency against clk_sys: unittest:platform:pio on rp-pico (build-only), compile:examples/driver/pwm/ws2812_pio
