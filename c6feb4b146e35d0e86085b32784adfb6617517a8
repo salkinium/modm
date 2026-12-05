@@ -1,0 +1,1 @@
+Validation: hw:nucleo-g474re: TC during slow HT callback ran 0 times before 1 after, datasheet:RM0440 12.6.2 + ES0430 2.3.1, compile:examples/analog/dac_dma + adc_dma_f4 + own F207/G474/U5A5/F103 projects
