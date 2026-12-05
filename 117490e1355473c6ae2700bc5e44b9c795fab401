@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix St7789 byte-swapped writeData looping on an empty span: hosttest:t.cpp St7789 loop bound, compile:examples/driver/display/st7789 + g474re harness
+- [driver] Reject negative coordinates in ParallelTft::setPixel: compile:g474re harness (ParallelTft instantiated)
