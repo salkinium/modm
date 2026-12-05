@@ -1,3 +1,5 @@
 Validation:
 - [driver] Fix LSM303A acceleration read offset and byte order: hosttest:LSM303A (1007/-504/12 mg before 1000/-500/15 after), compile:examples/driver/inertial/lsm303 + g474re harness
 - [driver] Fix LSM303A updateControl register mapping: compile:examples/driver/inertial/lsm303 + g474re harness
+
+- hw:disco-f303vc 2026-12-06 (accelerometer at 0x19, WHO_AM_I 0x33): driver X/Y/Z equal the raw OUT registers after (X 0 mg before vs 8 mg register); CTRL4 0x48 (BLE) before 0x08 after; updateControl(Control1 clear XEN) wrote CTRL2 before, CTRL1 0x57->0x56 after; updateControl(Control4 FS=4g) CTRL4 0x18 with CTRL1 kept. Sensor reads only ~30 mg at rest with X stuck at 0x0080 and barely responds to self-test, so absolute acceleration not verifiable (MEMS appears defective; board cannot be power-cycled on the CI hub)
