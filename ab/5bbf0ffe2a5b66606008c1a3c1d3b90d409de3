@@ -1,1 +1,3 @@
 Validation: compile: tools/scripts/drivers_compile.py (feature/driver-compile-ci) on nucleo-g474re instantiates GpioSampler, Hmc6343, Itg3200 and Touch2046; all compile (Itg3200 needs the setLowPassFilter fix in fix/driver-imu)
+
+- hw:nucleo-g474re 2026-12-06: test/modm/platform/gpio_sampler unit test passes (4304 tests, OK)
