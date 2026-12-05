@@ -1,0 +1,1 @@
+Validation: hw:nucleo-f207zg: ADC SMPR read 7/3 before 0/2 after, compile:examples/analog/adc_dma_f4 + adc_simple
