@@ -1,0 +1,1 @@
+Validation: compile:g474re harness + arm-none-eabi-g++ 15.3 repro

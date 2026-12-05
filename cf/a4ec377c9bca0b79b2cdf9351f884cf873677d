@@ -1,0 +1,1 @@
+Validation: compile: tools/scripts/drivers_compile.py (feature/driver-compile-ci) on nucleo-g474re instantiates Nrf24Config and Nrf24Phy; both compile. No hardware (no nRF24 here)

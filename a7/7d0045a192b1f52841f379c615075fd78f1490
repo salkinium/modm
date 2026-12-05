@@ -1,0 +1,1 @@
+Validation: hosttest:t.cpp STUSB4500 positions 1/2/3 (0/1/1 before 1/2/3 after), compile:examples/driver/usb/stusb4500 + g474re harness

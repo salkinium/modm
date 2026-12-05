@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix AS5600 fast filter threshold encoding: datasheet:AS5600 FTH table via web search (not PDF), compile:g474re harness static_assert FTH encoding
+- [driver] Fix AS5600 burn() compile error: compile:g474re harness (As5600 instantiated)

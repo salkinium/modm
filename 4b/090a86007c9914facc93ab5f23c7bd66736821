@@ -1,0 +1,4 @@
+Validation:
+- [driver] Fix MCP23 I2C transport writing past its buffer: compile:g474re harness -Warray-bounds=2 (old code warns subscript 2 above bounds, new clean)
+- [driver] Fix Mcp23x08::readAllInput overflowing its register buffer: hosttest:t.cpp mcp23x08 offset arithmetic, compile:g474re harness
+- [driver] Fix MCP23x08/x17 writePort calling a missing Flags method: compile:g474re harness (writePort called)

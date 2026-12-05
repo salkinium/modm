@@ -1,0 +1,1 @@
+Validation: hw:nucleo-g474re: test/integration/unaligned_access passes, hosttest:t.cpp asUnaligned (old fails casts away qualifiers), compile:examples/driver/pwm/ws2812b + sk6812

@@ -1,0 +1,4 @@
+Validation:
+- [driver] Fix logic analyzer reporting a full circular capture on stream DMA: hw:nucleo-f207zg: circular capture 256 samples head 64 before 64 samples head 0 after + logic_analyzer integration test passes, hw:nucleo-g474re: logic_analyzer integration test passes (channel DMA), compile:examples/driver/logic_analyzer + test/integration/logic_analyzer(_4ports)
+- [driver] Fix GpioSampler dump multiplying in 32 bits: hosttest:t.cpp GpioSampler 168000 cycles 2 us before 1000 us after, compile:g474re harness
+- [driver] Make the AdcSampler ready flag volatile: compile:examples/analog/adc_oversample_avr + adc_oversample_f4 + g474re harness

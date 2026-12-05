@@ -1,0 +1,1 @@
+Validation: hw:mega-2560-pro: TWBR=98 TWPS=1 at 20 kHz, hosttest:avri2c.cpp (20/10/1 kHz 52-96 % off before <=0.5 % after), compile:Mega 2560 own I2C 20 kHz project (failed tolerance assert before)

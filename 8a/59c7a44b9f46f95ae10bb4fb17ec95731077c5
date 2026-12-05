@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix IWR6843AOP TLV length check wrapping on 32-bit size_t: hosttest:IWR6843 TLV (corrupt lengths accepted before rejected after), compile:examples/driver/radar/iwr6843aop_h7 + g474re harness
+- [driver] Read IWR6843AOP temperature report as signed: datasheet:TI mmwavelink headers (rlInt16_t tmpRx0Sens), compile:examples/driver/radar/iwr6843aop_h7 + g474re harness

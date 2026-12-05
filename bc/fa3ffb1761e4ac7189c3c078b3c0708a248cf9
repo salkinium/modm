@@ -1,0 +1,3 @@
+Validation:
+- [math] Fix fromBcd() for more than 5 digits: unittest:bcd_test.cpp testFromBcd 0x123456, hosttest:bcd.cpp (57920 before 123456 after)
+- [math] Make toBcd() usable in constant expressions: unittest:bcd_test.cpp testToBcd constexpr cases
