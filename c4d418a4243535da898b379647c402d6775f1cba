@@ -1,0 +1,4 @@
+Validation:
+- [driver] Fix TMP175, DS1631 and TMP102 update rates: compile: scratch G474 project calling every changed DS1631/TMP175 method, examples/driver/temperature/tmp102; datasheet: DS1631 (tTC, R1:R0, TH/TL format), TMP175 SBOS288M (conversion times, limit format); no hardware (no sensors)
+- [driver] Fix DS1631 conversion handling and TMP175 conversion time: compile: scratch G474 project calling every changed DS1631/TMP175 method, examples/driver/temperature/tmp102; datasheet: DS1631 (tTC, R1:R0, TH/TL format), TMP175 SBOS288M (conversion times, limit format); no hardware (no sensors)
+- [driver] Fix DS1631 and TMP175 alarm limit encoding: compile: scratch G474 project calling every changed DS1631/TMP175 method, examples/driver/temperature/tmp102; datasheet: DS1631 (tTC, R1:R0, TH/TL format), TMP175 SBOS288M (conversion times, limit format); no hardware (no sensors)
