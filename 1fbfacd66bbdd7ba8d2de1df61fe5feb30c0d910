@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix LSM303A acceleration read offset and byte order: hosttest:LSM303A (1007/-504/12 mg before 1000/-500/15 after), compile:examples/driver/inertial/lsm303 + g474re harness
+- [driver] Fix LSM303A updateControl register mapping: compile:examples/driver/inertial/lsm303 + g474re harness
