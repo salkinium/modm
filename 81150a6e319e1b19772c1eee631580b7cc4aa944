@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix BME280 double pressure P4 multiplier typo: hosttest:BME280 P4 (100641.23 Pa before 100653.27 after), compile:examples/driver/pressure/bme280 + g474re harness
+- [driver] Sign-extend BME280 dig_H4 and dig_H5: hosttest:BME280 H4/H5 (negative part 3850 before -246 after), compile:examples/driver/pressure/bme280 + g474re harness
