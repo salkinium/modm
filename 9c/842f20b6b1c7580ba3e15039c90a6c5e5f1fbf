@@ -1,3 +1,5 @@
 Validation:
 - [uart] Only read STM32 DR to clear errors if one is set: hw:nucleo-f207zg: 64 of 64 RX bytes while TX ISR runs (before lost 3), datasheet:ES0182 2.11 checked (not applicable), compile:examples/logging/uart stm32
 - [uart] Make STM32 discardTransmitBuffer static: compile:F411 own project UartDevice<BufferedUart<UsartHal1, UartTxBuffer>> (did not compile before)
+
+- [uart] discardTransmitBuffer recheck 2026-12-06: hw:nucleo-f411re: UartDevice<BufferedUart<UsartHal2, UartTxBuffer<2048>>> writes; 1000 bytes queued, discardTransmitBuffer() sent 11, then output continues
