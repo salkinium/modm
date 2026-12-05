@@ -1,0 +1,3 @@
+Validation:
+- [rtt] Return the length written when all data fits: hw:nucleo-f207zg: writeBlocking returns with 10 bytes in up buffer, hw:nucleo-g474re: RTT checks pass, hosttest:rtt.cpp (writeBlocking(10) never finished before), compile:F411 own RTT project
+- [rtt] Fix down buffer fill level when wrapped: hw:nucleo-f207zg: wrapped fill level reads 8, hw:nucleo-g474re: RTT checks pass, hosttest:rtt.cpp (size 16 Rd 10 Wr 2: 24 before 8 after)
