@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix MCP7941x oscillator check and weekday: compile: examples/driver/rtc/mcp7941x, examples/driver/rtc/ds1302; no hardware
+- [driver] Decode the DS1302 year from BCD: compile: examples/driver/rtc/mcp7941x, examples/driver/rtc/ds1302; no hardware
