@@ -1,1 +1,3 @@
 Validation: hosttest:encoder (8 decrements +5 before -8 after), compile:examples/driver/encoder/encoder_output + g474re harness
+
+- hw:nucleo-f429zi 2026-12-06: PE12/PE13 sampled with modm:driver:logic_analyzer at 250 kHz while stepping 0 -> 8 -> 0 -> -4: before the fix the backward steps count forward (ends at +15), after 8 forward and 12 backward steps with valid quadrature
