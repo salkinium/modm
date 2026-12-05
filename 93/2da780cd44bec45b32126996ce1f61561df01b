@@ -2,3 +2,5 @@ Validation:
 - [driver] Fix MMC5603 getControl0/1/2 compile error: compile:g474re harness (Mmc5603 instantiated)
 - [driver] Fix LIS302DL click configuration compile errors: compile:examples/driver/inertial/lis302dl + g474re harness (both transports)
 - [driver] Fix LSM6DSO setRange/setOutputDataRate compile error: compile:examples/driver/inertial/lsm6dso + g474re harness incl. setOutputDataRate<104>()
+
+- no hardware: compile-only fix for an external chip that is not here
