@@ -1,1 +1,3 @@
 Validation: compile:examples/driver/temperature/max31865 + g474re harness
+
+- hw:nucleo-f429zi 2026-12-06: bit-bang SPI captured with the logic analyzer over two readout(): second VBias write 0xa0 (one-shot set) and off write 0x20 before, 0x80/0xa0/0x00 after
