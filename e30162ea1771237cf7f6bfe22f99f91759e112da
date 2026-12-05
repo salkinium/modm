@@ -1,0 +1,3 @@
+Validation:
+- [timer] Fix setOutputIdleState clearing CR2: hw:nucleo-f207zg: TIM1 CR2 0xc00 before 0xd21 after, hw:nucleo-g474re: TIM1 CR2 OIS5/OIS6, hw:nucleo-u5a5zj-q: TIM1 CR2 OIS5/OIS6 PASS
+- [timer] Fix getCompareValue for channel 5 and 6: hw:nucleo-g474re: getCompareValue(5/6) returned BDTR/CCR5 before and correct after, hw:nucleo-u5a5zj-q: getCompareValue(4/5/6) PASS, datasheet:RM0440 TIM1 register map
