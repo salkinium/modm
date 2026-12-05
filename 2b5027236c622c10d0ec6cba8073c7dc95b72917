@@ -1,0 +1,1 @@
+Validation: compile: examples/driver/radio/nrf24/data; logic only read, no hardware (no nRF24 here)
