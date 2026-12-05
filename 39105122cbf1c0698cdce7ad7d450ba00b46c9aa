@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix Sh1106 returning a value from startWriteDisplay: compile:g474re harness (Sh1106 constructed)
+- [driver] Add missing Siemens S75 portrait constructors: compile:g474re harness (S75 portrait constructed)
