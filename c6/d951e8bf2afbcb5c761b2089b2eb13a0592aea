@@ -1,1 +1,3 @@
 Validation: compile:examples/driver/inertial/lis3mdl (stm32 g4/f0/l4) + g474re harness static_asserts on rate/scale/high-speed encodings
+
+- no hardware: sensor not on any board here
