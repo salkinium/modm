@@ -1,1 +1,3 @@
 Validation: compile:g474re harness (Cat24Aa constructed)
+
+- no hardware: compile-only fix for an external chip that is not here
