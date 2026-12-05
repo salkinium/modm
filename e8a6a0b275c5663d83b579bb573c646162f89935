@@ -1,0 +1,3 @@
+Validation:
+- [adc] Fix AVR ADC prescaler off by one: hw:mega-2560-pro: ADPS 6 before 7 after, hosttest:avradc.cpp (12 prescaler mismatches before 0 after), compile:examples/analog/adc_basic_avr + attiny85 own project
+- [adc] Fix AVR ADC acknowledgeInterruptFlag not clearing ADIF: hw:mega-2560-pro: ADIF stayed 1 after acknowledge before and clears after, compile:examples/analog/adc_basic_avr
