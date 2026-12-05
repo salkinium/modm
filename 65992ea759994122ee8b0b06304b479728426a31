@@ -1,0 +1,1 @@
+Validation: hw:nucleo-f207zg: 2000 SPI DMA transfers clean (regression only, race not reproduced), compile:examples/driver/touch/touch2046 L4 (FIFO path) + F411 own project (non-FIFO path)
