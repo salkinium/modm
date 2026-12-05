@@ -4,3 +4,5 @@ Validation:
 - [driver] Fix L3GD20 updateControl register mapping: compile:examples/driver/inertial/l3gd20 + l3gd20_l4 + g474re harness
 
 - hw:disco-f303vc 2026-12-06 (L3GD20 on SPI1): configure(Dps2000, Hz760) CTRL1 0x0f before 0xff after; 2000 dps scale 35 before 70 mdps/LSB after; updateControl(Control4 FS=500dps) wrote CTRL1 (0x1f) before, CTRL4 0x10 + CTRL1 kept after, scale 17.5 mdps/LSB after
+
+- hw:disco-f429zi (MB1075B, L3GD20 on SPI5) 2026-12-06: same results: CTRL1 0x0f before 0xff after, 35 before 70 mdps/LSB after at 2000 dps, updateControl(Control2) wrote CTRL3 and Control4 wrote CTRL1 before, right registers after, 17.5 mdps/LSB at 500 dps; settled zero rate -1/3/1 dps at rest
