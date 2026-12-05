@@ -1,0 +1,1 @@
+Validation: hw:nucleo-f207zg: EXTI re-triggered in handler called once before twice after, hw:nucleo-g474re: EXTI 1 call before 2 after, hw:nucleo-u5a5zj-q: EXTI handler count 2 PASS
