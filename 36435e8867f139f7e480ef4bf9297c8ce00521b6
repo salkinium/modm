@@ -1,0 +1,5 @@
+Validation:
+- [ui] Do not overshoot or reverse slow animations: hosttest:anim.cpp stub clock (0->10 peak 15 before 10 after, u16 1->0 wrap, 311 backward steps before 0 after), compile:examples/ui/led_animation
+- [ui] Limit the animation time instead of truncating it: hosttest:anim.cpp u8 0->100 in 65536 ms (animated 0 ms before, 65535 ms after), compile:examples/ui/led_animation
+- [ui] Fix the Strobe period: hosttest:strobe.cpp (cycle 1100 ms before 1000 after), compile:examples/ui/led_animation
+- [ui] Fix the Indicator period: hosttest:indicator (cycle 1190 ms before 1000 after), compile:examples/ui/led_animation
