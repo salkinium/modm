@@ -1,1 +1,3 @@
 compile: nucleo-g071rb and arduino-uno project using fromBigEndian, BigEndian<> and asUnaligned: exactly those 3 warnings at the call sites, none from inside the headers. test/integration/unaligned_access on disco-f072rb 0 warnings. hosted unit tests 190113 pass. drivers_compile.py G474 0 of 149 fail. examples/driver pwm, pressure, touch, display 38 configs 0 failed.
+
+lbuild: selecting modm:architecture:unaligned prints the deprecation warning, without it nothing.
