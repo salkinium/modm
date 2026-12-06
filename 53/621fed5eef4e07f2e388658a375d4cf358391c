@@ -1,0 +1,3 @@
+Validation: hosttest: template rendered with the real code, 2M random malloc/free (1-200 B and near-max requests, 24 slots), block list walked after every op. Configs block/ram_length/heap_end: 16/1024/+1024, 16/1024/+8192, 16/2032/+2032, 16/2032/+16384, 8/1016/+8192. Before: walk errors after 88 ops with a grown heap (marker overflow), ASan bus error with 127 slots. After: 0 errors, 0 walk errors in all configs.
+
+hw:mega-2560-pro: 20000 random malloc/free with poisoned RAM above the heap, errors=0 fails=16 beyond_heap_end=0 (regression check, the default config never grows the heap).
