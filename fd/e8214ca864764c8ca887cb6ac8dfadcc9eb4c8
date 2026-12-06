@@ -1,0 +1,3 @@
+Validation: compile:SAMG55 SPI own project
+
+datasheet: G55 11289F §31.8.9 SPI_CSR SCBR 1..255, 0 forbidden; 470 kHz at 120 MHz picks 255, 446-469 kHz picked 256

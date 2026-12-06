@@ -1,0 +1,6 @@
+Validation: compile:RP own project with buffer.rx 128
+
+hw:rp-pico (dap_rig H7S port 4, SWD): Uart1 internal loopback 3 Mbaud, buffer.rx 128, counting stream, read in bursts after 40-60 us pauses (refill starts near the FIFO trigger level), at most 120 B in flight. Before: 184 sequence breaks in 3.01M bytes, first at byte 2172 (got 0x5c, want 0x7c, a stale slot 32 back). After: 0 in 3.01M bytes. With line-rate reads both versions had 0 errors.
+
+hw:rp-pico discardReceiveBuffer (dap_rig H7S port 4): loopback 115200, 120 B unread until the ISR masked RX, discard, send 50 B. Before: 0 received. After: 50 received, 0 errors.
+datasheet: RP2040 DS R13 §4.2.6 PL011 RXIFLSEL/RTINTR, IMSC RXIM bit 4 RTIM bit 6, matches pico-sdk uart.h

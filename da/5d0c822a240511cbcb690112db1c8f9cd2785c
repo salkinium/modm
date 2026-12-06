@@ -1,0 +1,6 @@
+Validation:
+- [pio] Disable side-set for programs without side-set: hosttest:pio.cpp no-side-set static_assert (fails old passes new), unittest:platform:pio on rp-pico (build-only static_asserts), compile:examples/driver/pwm/ws2812_pio
+- [pio] Allow absolute jump addresses 15..31: unittest:platform:pio on rp-pico (build-only static_asserts), compile:examples/driver/pwm/ws2812_pio
+- [pio] Check the state machine frequency against clk_sys: unittest:platform:pio on rp-pico (build-only), compile:examples/driver/pwm/ws2812_pio
+
+datasheet: RP2040 DS R13 §3.4.1/§3.4.2 Table 374/395 SIDESET_COUNT, JMP 5-bit address; RP2350 DS §11.5 same; §3.5.5 PIO runs off clk_sys

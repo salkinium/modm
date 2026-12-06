@@ -1,0 +1,5 @@
+Validation: compile:nRF5340 (nrfe) + nrf51422 own projects + examples/gpio/blinky nrf (nrf5340-dk offline, not flashed)
+
+hw:nrf5340-dk (app core, UARTE1 VCP): 5x write 512 B, discardTransmitBuffer(), write 'AFTER n', flushWriteBuffer(). Before: '012345012345...DONE', all AFTER lines lost. After: the burst in progress finishes (82 B), 429/430 B discarded, all 5 AFTER lines and DONE arrive.
+
+datasheet: nRF5340/nRF52840 PS UARTE/UART STOPTX/ENDTX/TXSTOPPED; burst in progress is sent and not counted by discard
