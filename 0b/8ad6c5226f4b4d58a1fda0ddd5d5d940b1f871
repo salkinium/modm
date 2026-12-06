@@ -1,0 +1,5 @@
+Validation:
+- [amnb] Return the full data length of large messages: unittest:amnb/message_test.cpp 300 B and 256 B dataLength/CRC, compile:examples/communication/amnb
+- [amnb] Give commands 0..3 one transmit attempt instead of 256: hosttest:amnbtx.cpp replica of tx_counter arithmetic (256 tries before 1 after), compile:examples/communication/amnb
+- [amnb] Send system errors as Type::Error: unittest:amnb/message_test.cpp testActionError (node_test.cpp fixed but never built), compile:examples/communication/amnb
+- [amnb] Make message copy assignment self-assignment safe: unittest:amnb/message_test.cpp self-assignment case, compile:examples/communication/amnb
