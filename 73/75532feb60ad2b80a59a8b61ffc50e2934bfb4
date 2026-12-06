@@ -1,1 +1,3 @@
 compile only: instantiated on nucleo-g474re (scratch project), no sensor attached. Checked against the datasheet text.
+
+datasheet: L3GD20 DocID022116 Rev 2 table 17/34 (REFERENCE 0x25), LSM303DLHC DocID018771 Rev 2 table 17/33 (REFERENCE_A 0x26).
