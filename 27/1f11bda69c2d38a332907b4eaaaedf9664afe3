@@ -1,2 +1,4 @@
 Validation: compile:examples/driver/gpio/pca9548a + g474re harness
 PCAL6524 auto-increment change dropped: hw:ingone-v7 PCAL6524 3-byte write/read of 0x08..0x0A without AI (cmd 0x08) and with AI (0x88) both hit all three registers (11 22 33 read back), so the pointer already increments within a bank group.
+
+datasheet: TI PCA9548A SCPS143G 8.6.3.2 read is a plain 1-byte read; writeCommandRegister cache now updated only after a successful write; compile:examples/driver/gpio/pca9548a
