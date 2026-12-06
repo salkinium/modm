@@ -1,0 +1,1 @@
+datasheet: AS5600 v1-06 figure 21 register map (BURN 0xFF: Burn_Angle 0x80, Burn_Setting 0x40), ZMCO 0x00 RO, ZPOS 0x01-02, MPOS 0x03-04, MANG 0x05-06, CONF 0x07-08.
