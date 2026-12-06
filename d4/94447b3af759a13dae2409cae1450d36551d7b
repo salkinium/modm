@@ -1,0 +1,3 @@
+Validation: hosttest:heap_test.cpp + heap_stress.cpp on real ram.cpp.in (old corrupts after 41 ops, new survives 200k), compile:mega-2560 own project
+
+hw:mega-2560-pro: 20000 random malloc/free (1-120 B, 12 slots) with the RAM above the initial 1 KiB block poisoned with 0xf0. Before: 3 blocks handed out past the heap end (phantom merge). After: 0, pattern errors 0 in both. Note: __heap_end is avr-libc's weak 0, so the heap never grows past ram_length.
