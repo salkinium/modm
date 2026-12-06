@@ -1,1 +1,3 @@
 Validation: hw:nucleo-f411re 3875394 back-to-back Rtc::now() reads over 20 s across midnight: 0 backwards, 0 jumps, RTC advanced 19664 ms (LSI). Regression only, the one-APB-cycle erratum window was not reproduced.
+
+datasheet: ES0182 2.9.2, ES0287 2.8.2 (same erratum, ~50 errata sheets, not G474), RM0383 17.3.6 shadow lock until DR read.
