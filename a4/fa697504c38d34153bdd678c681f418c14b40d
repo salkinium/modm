@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix Pca9548a::readCommandRegister returning the old value: compile:examples/driver/gpio/pca9548a + g474re harness
+- [driver] Set the PCAL6524 auto-increment bit for 24-bit accesses: compile:g474re harness (AI bit from Linux gpio-pca953x, NXP datasheet not fetched)
