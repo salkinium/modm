@@ -1,0 +1,3 @@
+Validation:
+- [driver] Fix Ssd1306::isWritable calling a missing function: compile:examples/driver/display/ssd1306 + g474re harness
+- [driver] Fix Ssd1306 multiplex and page window for 32-row panels: compile:examples/driver/display/ssd1306 + g474re harness (not verified on 128x32 panel)

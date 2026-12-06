@@ -1,0 +1,5 @@
+Validation:
+- [driver] Fix TCS3414 readColor buffer overflow: compile:examples/driver/color/tcs3414 + g474re harness
+- [driver] Fix TCS3414 writeRegister never sending the value: compile:examples/driver/color/tcs3414 + g474re harness
+
+- no hardware: chip not here (I2C/UART, nothing observable without the device)

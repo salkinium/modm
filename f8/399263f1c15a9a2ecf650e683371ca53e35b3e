@@ -1,0 +1,3 @@
+Validation: hosttest:BMP085 (AC5=33000 31.0 C before 15.3 after, UT 0x86A0 negative before), compile:examples/driver/pressure/bmp085 + g474re harness
+
+- no hardware: chip not here (I2C/UART, nothing observable without the device)

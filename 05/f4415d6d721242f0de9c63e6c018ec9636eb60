@@ -1,0 +1,3 @@
+Validation: compile:g474re harness (HclaX instantiated)
+
+- no hardware: chip not here (I2C/UART, nothing observable without the device)

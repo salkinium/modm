@@ -1,0 +1,1 @@
+Validation: compile:examples/driver/display/ili9341 + ext/lvgl_l4 + g474re harness
