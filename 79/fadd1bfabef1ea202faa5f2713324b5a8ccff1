@@ -1,0 +1,5 @@
+hw:nucleo-g071rb setColor round trip 5141 errors in 2600 before, 0 after. Buffer for G=0x80 R=0xff B=0x01 W=0x7f decoded as the SPI LSB-first bitstream: before 0x40 0x77 0x01 (simulated), after 0x80 0xff 0x01 0x7f.
+
+Python model of the bitstream: before 240 of 256 values per channel sent wrong, after 0.
+
+- no LEDs here, decoded from the buffer only
