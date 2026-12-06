@@ -1,0 +1,3 @@
+hw:nucleo-g071rb 13 LEDs, 200 rounds of random setColor/setColorBrightness/setBrightness/clear incl. out-of-range index: WS2812B and SK6812W buffers bit-identical before and after (fnv 5fa687f2 / 13c97bc0, cleared bdef3670 / 4d1be273).
+
+compile: examples/driver/pwm 0 failed.
