@@ -1,1 +1,3 @@
 Validation: hw:nucleo-l152re VREFINT on channel 17 with 384 cycles: before SQR3=0x11 SQR5=0 SMPR2=0 and 855 mV (channel 0, floating), after SQR5=0x11 SMPR2=0x00e00000 and 1212 mV; channel 5 sample time 24 then 9 cycles lands in SMPR3 bits 17:15 after, SMPR2 before
+
+datasheet: RM0038 12.15 (SQR1-5, SMPR0-3 incl. 12.15.18 SMPR0 on Cat.3-6), CMSIS: ADC_SMPR0 only in l1 xca/xd/xdx/xe headers.
