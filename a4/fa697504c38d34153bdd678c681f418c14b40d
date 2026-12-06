@@ -1,3 +1,2 @@
-Validation:
-- [driver] Fix Pca9548a::readCommandRegister returning the old value: compile:examples/driver/gpio/pca9548a + g474re harness
-- [driver] Set the PCAL6524 auto-increment bit for 24-bit accesses: compile:g474re harness (AI bit from Linux gpio-pca953x, NXP datasheet not fetched)
+Validation: compile:examples/driver/gpio/pca9548a + g474re harness
+PCAL6524 auto-increment change dropped: hw:ingone-v7 PCAL6524 3-byte write/read of 0x08..0x0A without AI (cmd 0x08) and with AI (0x88) both hit all three registers (11 22 33 read back), so the pointer already increments within a bank group.
