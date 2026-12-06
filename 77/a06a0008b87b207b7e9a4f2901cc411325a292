@@ -1,0 +1,1 @@
+Validation: hw:nucleo-f411re 3875394 back-to-back Rtc::now() reads over 20 s across midnight: 0 backwards, 0 jumps, RTC advanced 19664 ms (LSI). Regression only, the one-APB-cycle erratum window was not reproduced.
