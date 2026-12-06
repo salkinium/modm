@@ -1,0 +1,1 @@
+hw:nucleo-g474re TIM1 CCR5 with GC5C1|GC5C3 set, setCompareValue(5, 1234): before CCR5=000004d2, after a00004d2. setOutputIdleState(5/6, Set, Set): CR2=00010000/00040000 both before and after, the G474 ignores writes to the reserved bits 17/19. ch4 sets OIS4N (0000c000) as before.
