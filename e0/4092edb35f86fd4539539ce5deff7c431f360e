@@ -1,0 +1,1 @@
+compile: BufferedUart<LpuartHal1>::initialize<Board::SystemClock> on nucleo-g071rb, before 'Lpuart1' is not a member of 'Board::SystemClock', after builds.
