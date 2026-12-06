@@ -1,0 +1,1 @@
+datasheet: Microchip 24AA1025 DS20001941L 8.3 (pointer rolls over 0FFFFh to 00000h and 1FFFFh to 10000h, sequential reads limited to 512K blocks). No EEPROM hardware, compile only.

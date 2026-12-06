@@ -1,0 +1,3 @@
+hw:nucleo-l152re VREFINT ch17 at 4/24/96/384 cycles: after ADON+ADONS set after every setChannel, SMPR2 SMP17 written, 71/111/251/824 CPU cycles, 1507 counts at 384; SCAN toggles. Before identical, silicon accepts the writes with ADON=1.
+
+datasheet: RM0038 12.15.2/12.15.4-6/12.15.18 (SMPRx, SCAN only with ADON=0).

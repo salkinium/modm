@@ -1,0 +1,1 @@
+datasheet: MEMSIC MMC5603NJ Rev.B pp.8-10 (Status1 read-only, controls write-only, self-clearing bits, Sw_reset clears all registers, 20 ms power on time). No sensor hardware, compile only.

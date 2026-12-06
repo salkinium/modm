@@ -1,0 +1,1 @@
+datasheet: MCP7940N DS20005010H 5.3 note 2 and MCP79410 DS20002266H (wait for OSCRUN to clear before loading), TOSF min 1 ms, no max. No RTC hardware, compile only.

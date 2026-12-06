@@ -1,0 +1,1 @@
+datasheet: Maxim DS1631 19-7488 Rev 1 Table 5 and p.7/p.10 (THF/TLF stay 1 until overwritten with 0, Software POR resets to power-up state, conversions idle after power-up). No sensor hardware, compile only.
