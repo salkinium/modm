@@ -1,1 +1,1 @@
-Validation: hw:mega-2560-pro: TWBR=98 TWPS=1 at 20 kHz, hosttest:avri2c.cpp (20/10/1 kHz 52-96 % off before <=0.5 % after), compile:Mega 2560 own I2C 20 kHz project (failed tolerance assert before)
+Validation: hw:mega-2560-pro: TWBR=98 TWPS=1 at 20 kHz, hosttest:avri2c.cpp (at 16 MHz: 20 kHz gave 30.4 kHz, 1 kHz gave 1957 Hz before; 10 kHz was already exact at 16 MHz and only wrong at 8 MHz; <=0.5 % after), compile:Mega 2560 own I2C 20 kHz project (failed tolerance assert before)
