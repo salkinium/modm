@@ -2,3 +2,5 @@ Validation:
 - [driver] Fix block device range checks wrapping around: hosttest:t.cpp block device wrap + test/integration/block_device hosted run passes, compile:test/integration/block_device + spi_flash + spi_stack_flash
 - [driver] Reject unaligned BdSpiFlash erase addresses: compile:examples/ext/spi_flash_fatfs + spi_flash_storage + test/integration/spi_flash + g474re harness
 - [driver] Send write enable before BdSpiFlash chip erase: compile:examples/ext/spi_flash_fatfs + spi_flash_storage + test/integration/spi_flash + g474re harness
+
+hw:disco-f746ng N25Q128A QSPI flash via BitBangSpiMaster: erase(0x1800,0x1000) erased 0x1000-0x1FFF before, rejected after; erase(0xFFFFF000,0x1000) erased last sector before, rejected after; chip erase after program 0 ms no effect before, 52 s and all FF after; testBlockDevice passes
