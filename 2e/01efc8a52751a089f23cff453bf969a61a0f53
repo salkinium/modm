@@ -1,0 +1,3 @@
+hw:nucleo-g071rb Data of LM75, TMP102, L3GD20, LIS3DSH, HMC58x3, ITG3200, TCS3472, LSM303A at odd addresses, getter called through a non-inlined Data&: before all 8 HardFault (ldrh/ldrsh), after values bit-identical to the aligned instance and to the aligned values before.
+
+compile: drivers_compile.py on G474 0 of 149 files fail.
