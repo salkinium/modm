@@ -1,0 +1,1 @@
+datasheet: TAOS137A table 3 command register, notes to figures 20/21 (no byte count over I2C), note 1 to table 3 (TCS3404 SMBus 0xCF only), table 2 data order G R B C.
