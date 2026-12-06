@@ -1,0 +1,1 @@
+hw:nucleo-f207zg: configureAsynchronousRegion() for NE1-4 with extended mode and write timing ADDSET=5+r ADDHLD=2 DATAST=20+r BUSTURN=3, then read back FSMC_BWTR1-4 (0xA0000104/10C/114/11C). Before: 00031425 00031627 0fffffff 0fffffff, region 3 landed in BWTR2, regions 2 and 4 wrote reserved words. After: 00031425 00031526 00031627 00031728. No memory attached, registers only.
