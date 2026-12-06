@@ -1,0 +1,3 @@
+Validation:
+- [math] Saturate multiplication to the sign of the product: unittest:saturation_test.cpp signed/unsigned 8bit multiply cases, hosttest:sat.cpp (-100*2 127 before -128 after), compile:arm-none-eabi-g++ Saturated incl. Saturated<int8_t&>
+- [math] Fix linear interpolation of large unsigned output values: unittest:linear_interpolation_test.cpp uint8_t output case, hosttest:lin.cpp (22 before 150 after)

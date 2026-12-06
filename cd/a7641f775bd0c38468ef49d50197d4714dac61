@@ -1,0 +1,3 @@
+Validation:
+- [extint] Fix SAMD EIC sense configuration: hosttest:eic.cpp (CONFIG index/shift/mask math), compile:examples/gpio/interrupt_samd
+- [extint] Fix SAMD EIC interrupt flag handling: hosttest:eicisr.cpp (old ISR hangs on flag without handler), compile:examples/gpio/interrupt_samd
