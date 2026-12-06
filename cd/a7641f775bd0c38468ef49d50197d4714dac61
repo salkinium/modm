@@ -1,3 +1,5 @@
 Validation:
 - [extint] Fix SAMD EIC sense configuration: hosttest:eic.cpp (CONFIG index/shift/mask math), compile:examples/gpio/interrupt_samd
 - [extint] Fix SAMD EIC interrupt flag handling: hosttest:eicisr.cpp (old ISR hangs on flag without handler), compile:examples/gpio/interrupt_samd
+
+datasheet: SAM D21 42181G §20.8.10 CONFIGn 4 bits per EXTINT[n*8+x], §20.8.8 INTFLAG write-one-to-clear, Table 20-5 SENSE values; eic.h CONFIG[2]
