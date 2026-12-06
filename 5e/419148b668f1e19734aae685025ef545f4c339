@@ -1,1 +1,3 @@
 compile only: instantiated on nucleo-g474re (scratch project), no sensor attached. Checked against the datasheet text.
+
+datasheet: DS1631/DS1631A/DS1731 19-7488 Rev 1 command set, config/TH/TL sections p.7 (stop before write), tWR 10 ms max, table 5 1SHOT, 7-bit address 1001 A2A1A0.
