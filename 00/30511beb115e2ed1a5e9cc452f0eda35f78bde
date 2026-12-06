@@ -1,0 +1,3 @@
+hw:nucleo-f091rc examples/core/hard_fault at -Os and -O3 (crash forced without button): coredump stored, report after reboot with build ID, r0=0x17 r1=0x2B from function2(23, 43). Before: -O3 failed to assemble (lo register required).
+
+- nucleo-f072rb not in CI, tested on F091RC (same Cortex-M0)
