@@ -1,1 +1,1 @@
-drivers_compile.py on develop 0b972522a (nucleo-g474re): 119 driver modules, 149 files, 170 instantiations, 2 skipped (AdcSampler, BdHeap), 0 failed, 29 s with 7 jobs. Before the bug-class review fixes develop failed 26 files.
+drivers_compile.py on develop 0030511be (nucleo-g474re): 119 driver modules, 149 files, 170 instantiations, 2 skipped (AdcSampler, BdHeap), 0 failed, ~30 s with 7 jobs. Before the bug-class review fixes develop failed 26 files.
