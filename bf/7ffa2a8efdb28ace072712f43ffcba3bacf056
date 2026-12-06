@@ -1,0 +1,3 @@
+Validation:
+- [timer] Fix SAM TC getInterruptFlags dropping flags: compile:examples/timer/timer_sam + timer_samg55, datasheet:same70b/samg51 CMSIS headers (masks checked)
+- [pwm] Fix SAM PWM setDeadTimeGeneration clearing TCTS instead of DTE: compile:examples/timer/pwm_sam + SAME70 own project with PWM ChannelMode static_asserts

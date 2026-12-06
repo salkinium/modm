@@ -1,0 +1,3 @@
+Validation: compile:examples/driver/display/ili9341 + ext/lvgl_l4 + g474re harness
+
+hw:disco-f429zi ILI9341 on SPI5, two drawRaw() of one buffer captured with the logic analyzer: second frame byte-swapped (00 12 01 13) before, identical big-endian frames (12 00 13 01) after
